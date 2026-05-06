@@ -1,0 +1,161 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    gap: 50px;
+    margin: 0;
+}
+
+.hero{
+    background-color: #1f2937;
+    display: flex;
+    flex-direction: column;
+    padding: 0 300px;
+    padding-bottom: 150px;
+    gap: 50px;
+}
+
+.hero-header{
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-body{
+    display: flex;
+    gap: 50px;
+
+}
+
+.hero-subtext, a{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+.hero-content, .hero-image_placeholder{flex: 1 1 50%;}
+.hero-image_placeholder{
+    background-color: #8f8f8f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a{text-decoration: none;}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+.hero-button{
+    background-color: #3882f6;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    color: #ffffff;
+    
+}
+
+.logo{
+    font-size: 24px;
+    color: #f9faf8;
+    font-weight: bold;
+}
+.content-info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.info-header{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+.info-container{
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+}
+.cards-row{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.image{
+    border: 2px solid blue;
+    height: 150px;
+    width: 150px;
+    border-radius: 10%;
+}
+.quote-container{background-color: #e5e7eb;
+    padding: 50px 350px 20px 350px ;    
+}
+.quote-section{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.quoted{
+    align-self: flex-end;
+    font-weight: 900;
+}
+
+.quote{
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    color: #1f2937;
+}
+
+.call-to-action-card{
+    background-color: #3882f6;
+    border-radius: 10px;
+    margin: 0 300px;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 100px;
+    color: #f9faf8;
+}
+
+.call-text{
+    flex: 1 1 75%;
+}
+.call-header{
+    font-weight: 900;
+    font-size: 24px;
+}
+.call-subtext{
+    font-size: 18px;
+}
+
+.call-button{
+    background-color:#3882f6;
+    border:1px solid white;
+    color: #f9faf8;
+    padding: 10px 30px;
+    border-radius: 12%;
+}
+
+.footer{
+    margin: 0;
+    height: 100px;
+    background-color: #1f2937;
+    color: #f9faf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
